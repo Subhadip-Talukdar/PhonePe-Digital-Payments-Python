@@ -1,4 +1,4 @@
-# 09 · PhonePe Digital Payments Analysis
+# · PhonePe Digital Payments Analysis
 
 **Module:** Python (pandas, plotly, optional SQL + Streamlit)  **Dataset:** [PhonePe Pulse](https://github.com/PhonePe/pulse), official aggregates (CDLA-Permissive-2.0), **2018 Q1 – 2026 Q2**, 36 states/UTs, ~780 districts  **Column profile:** [DATA_PROFILE.md](DATA_PROFILE.md)
 
